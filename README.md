@@ -1,1 +1,3 @@
-# tds-2026-sep-ga6-q2-1797548316
+# TDS 2026 Sep GA6 - Question 2: The chart without a CSV
+
+Automated agent report submission containing date codes and exact revenue values.
